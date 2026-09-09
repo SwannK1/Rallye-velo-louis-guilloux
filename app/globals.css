@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+/* ── Palette éditoriale ───────────────────────────────────────────── */
+:root {
+  --paper: #F5F0E8;
+  --ink: #1C1810;
+  --ink-light: #5A4F42;
+  --stone: #73665A;
+  --muted: #EDE7DB;
+  --frame: #DDD5C8;
+  --accent: #A45225;
+  --accent-bg: #F0E8D8;
+
+  /* Accent secondaire « après-midi » (baie / horizon) — un seul ton
+     complémentaire, réservé aux petits éléments (traits, puces, pastilles)
+     du parcours de l'après-midi. Ce n'est pas une deuxième palette : le
+     fond, l'encre et le cadre restent partagés avec le reste du site.
+     Contraste vérifié ≥ 5.5:1 sur --paper et --muted. */
+  --accent-secondary: #3F6259;
+  --accent-secondary-bg: #E6EDE9;
+}
+
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-ink-light: var(--ink-light);
+  --color-stone: var(--stone);
+  --color-muted: var(--muted);
+  --color-frame: var(--frame);
+  --color-accent: var(--accent);
+  --color-accent-bg: var(--accent-bg);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-accent-secondary-bg: var(--accent-secondary-bg);
+  --font-sans: var(--font-work-sans);
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-lora);
+}
+
+/* ── Typographie globale ──────────────────────────────────────────── */
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-lora), Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-playfair), Georgia, serif;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+/* Le texte d'interface (nav, boutons, badges, légendes, métadonnées) utilise
+   la sans-serif éditoriale plutôt que le corps en Lora — elle porte la classe
+   utilitaire Tailwind `font-sans`, alimentée par --font-sans ci-dessus. */
+
+/* ── Extraits littéraires ─────────────────────────────────────────── */
+blockquote {
+  font-style: italic;
+  color: var(--ink-light);
+  white-space: pre-wrap;
+  line-height: 1.8;
+}
+
+/* ── Interactions discrètes ───────────────────────────────────────── */
+@media (prefers-reduced-motion: no-preference) {
+  a,
+  button {
+    transition:
+      opacity 150ms ease,
+      background-color 150ms ease,
+      border-color 150ms ease,
+      transform 150ms ease;
+  }
+}
+
+a:hover,
+button:hover {
+  opacity: 0.72;
+}
+
+a:active,
+button:active {
+  opacity: 0.55;
+}
+
+/* Cartes et lignes cliquables : un contour plus chaud au survol plutôt
+   qu'un simple assombrissement — l'opacité seule aplatit les grandes
+   surfaces bordées. */
+.card-link {
+  transition:
+    border-color 150ms ease,
+    background-color 150ms ease;
+}
+
+.card-link:hover {
+  opacity: 1;
+  border-color: var(--accent) !important;
+  background: var(--accent-bg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-link:hover {
+    transform: translateY(-1px);
+  }
+}
+
+/* ── Motifs matin / après-midi ────────────────────────────────────────
+   Purement décoratifs (toujours aria-hidden côté HTML) : ils ne portent
+   aucune information par eux-mêmes, seulement une ambiance. CSS pur,
+   pas d'image, pas de dépendance au mouvement. */
+
+/* Matin — trame fine évoquant un plan de ville / une règle d'archives. */
+.motif-matin {
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--frame) 0,
+    var(--frame) 1px,
+    transparent 1px,
+    transparent 14px
+  );
+}
+
+/* Après-midi — dégradé doux évoquant l'horizon de la baie. */
+.motif-apresmidi {
+  background-image: linear-gradient(
+    to bottom,
+    var(--accent-secondary-bg) 0%,
+    transparent 100%
+  );
+}
