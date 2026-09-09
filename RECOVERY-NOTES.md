@@ -21,6 +21,6 @@ Les contenus exacts des composants `Button`, `JsonLd` et `HeritageImage` étaien
 - source TSX exacte de la route `/programme` (le contenu rendu a été préservé) ;
 - versions tardives exactes de `lib/data/chronologie.ts` et de plusieurs composants ;
 
-Les fichiers `* 2.ts` et `page 2.tsx` ont été conservés comme sources métier non suivies historiquement susceptibles d'aider une validation humaine. Ils n'ont pas été utilisés pour remplacer silencieusement leurs homologues canoniques.
+Les fichiers `lib/data/etapes 2.ts`, `lib/data/partenaires 2.ts` et `app/etapes/[slug]/page 2.tsx` ont été comparés à leurs homologues canoniques lors de la stabilisation post-récupération. Ils n'étaient importés nulle part et ne contenaient aucun travail métier absent des versions canoniques, plus récentes et plus complètes. Ces trois doublons obsolètes ont donc été retirés du seul dépôt reconstruit.
 
 Le worktree contient toujours les passages relatifs aux réfugiés espagnols. Aucun artefact disponible ne démontre que leur suppression avait été finalisée ; aucune réécriture éditoriale n'a donc été effectuée.
