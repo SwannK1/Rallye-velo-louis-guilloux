@@ -311,7 +311,7 @@ Aucun portrait n'a été intégré au site à l'issue de cette vérification.
 | Maison Louis Guilloux (bâtiment) | Aucune image libre trouvée — tombe utilisée en substitution assumée |
 | Portrait de Georges Palante | Trouvé mais écarté (résolution + provenance) |
 | Portrait de Louis Guilloux | Trouvé mais écarté (résolution insuffisante) |
-| Tombe de Lucien Camus (cimetière Saint-Michel) | Aucune image trouvée |
+| Tombe de Lucien Camus (cimetière Saint-Michel) | Photographie de terrain intégrée le 9 septembre 2026 |
 | Camp de prisonniers/réfugiés, vallée du Gouédic | Aucune image d'époque du camp lui-même trouvée ; seules des vues générales de la vallée sont utilisées |
 | Plage du Valais / grève de Cesson | Correspondance géographique exacte non confirmée avec certitude |
 | Portrait d'Albert Camus | Trouvé mais écarté (chaîne de droits non établie) |
@@ -327,3 +327,35 @@ Côtes-d'Armor (fonds 16 Fi, versé sur Wikimedia Commons) sont sous Licence Ouv
 (Etalab), qui autorise la réutilisation y compris commerciale sous réserve de mention de la
 source. Les conditions générales du fonds sont publiées sur
 https://archives.cotesdarmor.fr/cartes-postales-et-photographies.
+
+## Photographies de terrain intégrées le 9 septembre 2026
+
+Ces fichiers proviennent des visuels fournis directement pour le projet. Les copies web ont été
+redimensionnées sans recadrage, leur orientation a été normalisée et leurs métadonnées EXIF ont
+été supprimées. Crédit commun : « Photo : collection du projet ».
+
+### lucien-camus-tombe-saint-michel.jpg
+
+- **Sujet vérifiable** : croix funéraire portant le nom de Lucien Camus et plaque indiquant qu'il
+  est le père d'Albert Camus.
+- **Lieu** : cimetière Saint-Michel, Saint-Brieuc, d'après le nom explicite du fichier fourni.
+- **Usage** : première photographie de l'étape Saint-Michel.
+
+### cimetiere-hillion-entree.jpg
+
+- **Sujet** : portail métallique blanc, allée centrale et tombes du cimetière.
+- **Lieu** : Hillion, d'après le nom explicite du fichier fourni ; cette image n'est pas attribuée
+  au cimetière Saint-Michel.
+- **Usage** : première photographie de l'étape Hillion.
+
+### georges-palante-panneau-tombe.jpg
+
+- **Sujet vérifiable** : panneau patrimonial intitulé « Tombe de Georges Palante ».
+- **Lieu** : cimetière d'Hillion, indiqué dans le texte lisible du panneau.
+- **Usage** : première photographie de l'étape Georges Palante.
+
+### louis-guilloux-accueil.jpg
+
+- **Sujet** : dessin de Louis Guilloux à vélo devant une maison de la plage de La Grandville.
+- **Source** : visuel d'accueil fourni et validé pour le projet.
+- **Usage** : image principale du hero de la page d'accueil.

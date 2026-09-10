@@ -436,6 +436,10 @@ Après la messe, un long cortège se forma sur la place, l'évêque en tête, en
       },
     ],
     images: [
+      etapeImage(
+        "lucien-camus-tombe-saint-michel",
+        "La tombe de Lucien Camus, père d'Albert Camus, au cimetière Saint-Michel",
+      ),
       etapeImage("cimetiere-saint-michel-ancienne"),
       etapeImage("cimetiere-saint-michel-contemporaine"),
     ],
@@ -570,7 +574,11 @@ Elle avait été le professeur de français de ma mère, à l'École normale d'i
         publicationStatus: "short-quote-only",
       },
     ],
-    images: [etapeImage("hillion-bourg-ancienne"), etapeImage("hillion-eglise-contemporaine")],
+    images: [
+      etapeImage("cimetiere-hillion-entree"),
+      etapeImage("hillion-bourg-ancienne"),
+      etapeImage("hillion-eglise-contemporaine"),
+    ],
     status: "published",
     motsCles: ["amitié", "littérature"],
     filRouge: {
@@ -632,6 +640,7 @@ En un mot, le but de l'éducation est de prévenir l'originalité et de réduire
       },
     ],
     images: [
+      etapeImage("georges-palante-panneau-tombe"),
       etapeImage(
         "villa-georges-palante-hillion",
         "La villa de La Grandville, à Hillion, où vécut et mourut Georges Palante",
