@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Button from "@/components/Button";
 import { pageMetadata, SITE_NAME } from "@/lib/seo";
 
 const title = "Livret";
@@ -32,20 +32,14 @@ export default function LivretPage() {
         littéraires et les informations pratiques de chaque lieu.
       </p>
       <p
-        className="text-sm font-sans"
-        style={{ color: "var(--stone)" }}
+        className="text-sm font-sans mb-6"
+        style={{ color: "var(--ink-light)" }}
       >
-        Sa version imprimable n&apos;est pas encore publiée. En attendant,
-        chaque étape est consultable en ligne depuis la page{" "}
-        <Link
-          href="/etapes"
-          className="underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 rounded"
-          style={{ color: "var(--accent)" }}
-        >
-          Étapes
-        </Link>
-        .
+        Retrouvez le parcours complet dans sa version numérique (PDF, 84,84 Mo).
       </p>
+      <Button href="/livret.pdf" variant="accent" external>
+        Consulter le livret
+      </Button>
     </div>
   );
 }

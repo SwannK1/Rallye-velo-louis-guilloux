@@ -123,18 +123,35 @@ export default function PartenairesPage() {
                     {partenaire.role}
                   </p>
                   {partenaire.url && (
-                    <a
-                      href={partenaire.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-block py-1 -my-1 text-sm font-sans font-medium underline transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 rounded"
-                      style={{ color: "var(--accent)" }}
-                    >
-                      Site officiel
-                      <span className="sr-only">
-                        {" "}(s&apos;ouvre dans un nouvel onglet)
-                      </span>
-                    </a>
+                    <div className="flex flex-wrap gap-x-5 gap-y-2">
+                      <a
+                        href={partenaire.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block py-1 -my-1 text-sm font-sans font-medium underline transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 rounded"
+                        style={{ color: "var(--accent)" }}
+                      >
+                        {partenaire.additionalUrls ? "Site d'À Triporteur" : "Site officiel"}
+                        <span className="sr-only">
+                          {" "}(s&apos;ouvre dans un nouvel onglet)
+                        </span>
+                      </a>
+                      {partenaire.additionalUrls?.map((link) => (
+                        <a
+                          key={link.url}
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-block py-1 -my-1 text-sm font-sans font-medium underline transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 rounded"
+                          style={{ color: "var(--accent)" }}
+                        >
+                          {link.label}
+                          <span className="sr-only">
+                            {" "}(s&apos;ouvre dans un nouvel onglet)
+                          </span>
+                        </a>
+                      ))}
+                    </div>
                   )}
                   {partenaire.logo && (
                     <p

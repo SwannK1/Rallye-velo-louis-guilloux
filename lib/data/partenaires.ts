@@ -16,6 +16,10 @@ export type Partenaire = {
   name: string;
   role: string;
   url?: string;
+  additionalUrls?: Array<{
+    label: string;
+    url: string;
+  }>;
   sourceNote: string;
   logo?: PartenaireLogo;
 };
@@ -105,8 +109,15 @@ export const partenairesData: Partenaire[] = [
     id: "triporteur-vagabonheurs",
     name: "À Triporteur et les Vagabonheurs",
     role: "Partenaire du Rallye Vélo Louis Guilloux, mentionné sur l'affiche officielle du projet.",
+    url: "https://www.atriporteur.fr/",
+    additionalUrls: [
+      {
+        label: "Site des Vagabonheurs",
+        url: "https://lesvagabonheurs.bzh/",
+      },
+    ],
     sourceNote:
-      "Affiche officielle du Rallye Vélo Louis Guilloux (livret, page 1). Antenne briochine de l'association « À vélo sans âge », renommée « Les Vagabonheurs » début 2024 ; aucun site officiel ni logo numérique retrouvé au 19 août 2026.",
+      "Affiche officielle du Rallye Vélo Louis Guilloux (livret, page 1). Sites officiels d'À Triporteur et des Vagabonheurs vérifiés le 10 septembre 2026.",
   },
 ];
 
