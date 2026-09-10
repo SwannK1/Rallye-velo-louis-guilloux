@@ -13,7 +13,10 @@ import RouteDivider from "@/components/RouteDivider";
 import { pageMetadata } from "@/lib/seo";
 import { eventJsonLd } from "@/lib/structuredData";
 
-const heroImage = getImageById("tour-cesson-contemporaine");
+const heroImage = {
+  src: "/images/accueil/louis-guilloux-accueil.jpg",
+  alt: "Dessin de Louis Guilloux à vélo devant une maison de la plage de La Grandville.",
+};
 
 const homeTitle = "Randonnée vélo Louis Guilloux — Saint-Brieuc, 20 septembre 2026";
 
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
     description:
       "Randonnée à vélo littéraire sur les traces de Louis Guilloux à Saint-Brieuc : deux parcours, des étapes patrimoniales et des extraits lus en chemin, le 20 septembre 2026.",
     path: "/",
-    image: { url: `/images/lieux/${heroImage.fileName}`, alt: heroImage.alt },
+    image: { url: heroImage.src, alt: heroImage.alt },
   }),
 };
 
@@ -40,7 +43,7 @@ export default function HomePage() {
         className="border-b"
         style={{ background: "var(--muted)", borderColor: "var(--frame)" }}
       >
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-24 grid gap-10 lg:grid-cols-2 lg:items-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12 lg:py-16 grid gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-center">
           <div className="max-w-xl">
             <p
               className="text-sm font-sans tracking-widest uppercase mb-4"
@@ -76,15 +79,15 @@ export default function HomePage() {
 
           <figure className="order-first lg:order-none">
             <div
-              className="relative w-full overflow-hidden rounded-2xl border"
-              style={{ borderColor: "var(--frame)", aspectRatio: "4 / 3" }}
+              className="relative w-full overflow-hidden rounded-2xl border bg-white"
+              style={{ borderColor: "var(--frame)", aspectRatio: "2048 / 1448" }}
             >
               <Image
-                src={`/images/lieux/${heroImage.fileName}`}
+                src={heroImage.src}
                 alt={heroImage.alt}
                 fill
-                sizes="(min-width: 1024px) 490px, 100vw"
-                className="object-cover"
+                sizes="(min-width: 1280px) 720px, (min-width: 1024px) 58vw, 100vw"
+                className="object-contain"
                 priority
               />
             </div>
@@ -92,7 +95,7 @@ export default function HomePage() {
               className="mt-2 text-xs font-sans"
               style={{ color: "var(--stone)" }}
             >
-              {heroImage.title} — {heroImage.credit}
+              Visuel Louis Guilloux — collection du projet
             </figcaption>
           </figure>
         </div>
