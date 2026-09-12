@@ -35,7 +35,7 @@ export default function LivretPage() {
         className="text-sm font-sans mb-6"
         style={{ color: "var(--ink-light)" }}
       >
-        Retrouvez le parcours complet dans sa version numérique (PDF, 84,84 Mo).
+        Retrouvez le parcours complet dans sa version numérique (PDF, 18,02 Mo).
       </p>
       <Button href="/livret.pdf" variant="accent" external>
         Consulter le livret
