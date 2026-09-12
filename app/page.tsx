@@ -353,10 +353,9 @@ export default function HomePage() {
                 className="text-sm leading-relaxed mb-4 font-sans"
                 style={{ color: "var(--ink-light)" }}
               >
-                Le déroulé de la journée : parcours du matin, pique-nique
-                à la Villa Rohannec&apos;h, puis parcours de l&apos;après-midi.
-                Les horaires précis seront publiés dès qu&apos;ils seront
-                fixés.
+                Départ à 10 h de la gare de Saint-Brieuc, pique-nique à
+                12 h 30 à la Villa Rohannec&apos;h, parcours de l&apos;après-midi
+                à 13 h 30, puis clôture à 18 h à la Maison Louis Guilloux.
               </p>
               <Link
                 href="/programme"

@@ -22,7 +22,8 @@ export function eventJsonLd() {
     "@context": "https://schema.org",
     "@type": "Event",
     name: SITE_NAME,
-    startDate: "2026-09-20",
+    startDate: "2026-09-20T10:00:00+02:00",
+    endDate: "2026-09-20T18:00:00+02:00",
     eventStatus: "https://schema.org/EventScheduled",
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     description:

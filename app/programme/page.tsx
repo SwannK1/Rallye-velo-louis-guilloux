@@ -32,7 +32,10 @@ function RouteList({ routeId }: { routeId: "matin" | "apres-midi" }) {
   return (
     <section className="py-10">
       <div className="mb-6 flex items-end justify-between gap-4">
-        <h2 className="text-2xl sm:text-3xl">{route.name.toUpperCase()}</h2>
+        <h2 className="text-2xl sm:text-3xl">
+          {routeId === "matin" ? "10 H · " : "13 H 30 · "}
+          {route.name.toUpperCase()}
+        </h2>
         <span className="font-sans text-sm" style={{ color: "var(--stone)" }}>{route.distance}</span>
       </div>
       <ol className="space-y-3">
@@ -60,7 +63,7 @@ export default function ProgrammePage() {
     <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-16">
       <header className="mb-10 text-center">
         <p className="mb-3 font-sans text-xs font-semibold tracking-widest" style={{ color: "var(--accent)" }}>
-          SAMEDI 20 SEPTEMBRE 2026 · SAINT-BRIEUC
+          DIMANCHE 20 SEPTEMBRE 2026 · SAINT-BRIEUC
         </p>
         <h1 className="text-4xl sm:text-5xl">Programme</h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg" style={{ color: "var(--ink-light)" }}>{description} Deux parcours, une pause à la Villa Rohannec&apos;h, et une lecture à chaque étape.</p>
@@ -78,7 +81,7 @@ export default function ProgrammePage() {
           <Image src={`/images/lieux/${villa.fileName}`} alt={villa.alt} fill sizes="(min-width: 640px) 50vw, 100vw" className="object-cover" />
         </div>
         <div>
-          <p className="font-sans text-xs font-semibold tracking-widest" style={{ color: "var(--accent)" }}>PAUSE</p>
+          <p className="font-sans text-xs font-semibold tracking-widest" style={{ color: "var(--accent)" }}>12 H 30 · PAUSE</p>
           <h2 className="mt-2 text-2xl">Pique-nique — Villa Rohannec&apos;h</h2>
           <p className="mt-3" style={{ color: "var(--ink-light)" }}>Présentation du lieu et activités littéraires, avant le départ du parcours de l&apos;après-midi depuis le collège Ernest Renan.</p>
         </div>
@@ -96,14 +99,14 @@ export default function ProgrammePage() {
       <RouteDivider tone="accent-secondary" />
 
       <section className="py-10 text-center">
-        <p className="font-sans text-xs font-semibold tracking-widest" style={{ color: "var(--accent)" }}>ARRIVÉE</p>
+        <p className="font-sans text-xs font-semibold tracking-widest" style={{ color: "var(--accent)" }}>18 H · ARRIVÉE</p>
         <h2 className="mt-2 text-2xl">Maison Louis Guilloux — 13 rue Lavoisier</h2>
         <p className="mt-3" style={{ color: "var(--ink-light)" }}>La randonnée s&apos;achève là où vécurent Louis et Renée Guilloux, à Saint-Brieuc.</p>
         <Link href="/louis-guilloux" className="mt-4 inline-block font-sans text-sm font-semibold" style={{ color: "var(--accent)" }}>En savoir plus →</Link>
       </section>
 
       <p className="rounded-xl border p-5 text-sm" style={{ borderColor: "var(--frame)", background: "var(--muted)", color: "var(--ink-light)" }}>
-        Les horaires précis (rendez-vous, départs, retour) seront publiés dès qu&apos;ils seront fixés. Consultez la page <Link href="/infos-pratiques" className="font-semibold underline">Infos pratiques</Link> pour les mises à jour.
+        Participation gratuite, à la journée ou à la demi-journée. Consultez la page <Link href="/infos-pratiques" className="font-semibold underline">Infos pratiques</Link> pour préparer votre venue et vous inscrire.
       </p>
     </div>
   );

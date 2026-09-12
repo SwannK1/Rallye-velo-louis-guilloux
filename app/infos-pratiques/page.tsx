@@ -162,7 +162,7 @@ export default function InfosPratiquesPage() {
                 className="font-sans text-sm w-16 flex-shrink-0 pt-0.5"
                 style={{ color: "var(--stone)" }}
               >
-                Matin
+                10 h
               </span>
               <p style={{ color: "var(--ink-light)" }}>
                 Départ de la <strong>gare centrale de Saint-Brieuc</strong>{" "}
@@ -177,7 +177,7 @@ export default function InfosPratiquesPage() {
                 className="font-sans text-sm w-16 flex-shrink-0 pt-0.5"
                 style={{ color: "var(--stone)" }}
               >
-                Midi
+                12 h 30
               </span>
               <p style={{ color: "var(--ink-light)" }}>
                 Pique-nique à la <strong>Villa Rohannec&apos;h</strong>.
@@ -191,28 +191,28 @@ export default function InfosPratiquesPage() {
                 className="font-sans text-sm w-16 flex-shrink-0 pt-0.5"
                 style={{ color: "var(--stone)" }}
               >
-                Après-midi
+                13 h 30
               </span>
               <p style={{ color: "var(--ink-light)" }}>
-                Départ du <strong>collège Ernest Renan</strong> pour le
-                parcours de l&apos;après-midi.
+                Départ du parcours de l&apos;après-midi.
+              </p>
+            </li>
+            <li
+              className="flex gap-4 border-l-2 pl-3 -ml-px"
+              style={{ borderColor: "var(--accent)" }}
+            >
+              <span
+                className="font-sans text-sm w-16 flex-shrink-0 pt-0.5"
+                style={{ color: "var(--stone)" }}
+              >
+                18 h
+              </span>
+              <p style={{ color: "var(--ink-light)" }}>
+                Clôture à la <strong>Maison Louis Guilloux</strong>, 13 rue
+                Lavoisier à Saint-Brieuc.
               </p>
             </li>
           </ul>
-          <p
-            className="mt-4 text-sm font-sans"
-            style={{ color: "var(--stone)" }}
-          >
-            Horaires précis à venir — voir la page{" "}
-            <Link
-              href="/programme"
-              className="underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 rounded"
-              style={{ color: "var(--accent)" }}
-            >
-              Programme
-            </Link>
-            .
-          </p>
         </Block>
 
         <Block icon={<IconBike />} title="Parcours">
@@ -286,12 +286,28 @@ export default function InfosPratiquesPage() {
           </div>
         </Block>
 
-        <Block icon={<IconInfo />} title="En cas de besoin">
-          <p style={{ color: "var(--ink-light)" }}>
-            Les informations complémentaires (horaires précis, équipement,
-            contact sur place) seront publiées sur cette page dès qu&apos;elles
-            seront fixées.
-          </p>
+        <Block icon={<IconInfo />} title="Participation">
+          <div className="space-y-3" style={{ color: "var(--ink-light)" }}>
+            <p>
+              La participation est <strong>gratuite</strong>, à la journée
+              complète ou à la demi-journée, avec un vélo classique ou
+              électrique.
+            </p>
+            <p>
+              Le parcours est accessible aux personnes à mobilité réduite
+              grâce à À Triporteur et aux Vagabonheurs, sur réservation.
+            </p>
+            <a
+              href="https://framaforms.org/inscription-randonnee-velo-louis-guilloux-dimanche-20-septembre-2026-1787397713"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block py-1 -my-1 font-sans text-sm font-semibold underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 rounded"
+              style={{ color: "var(--accent)" }}
+            >
+              S&apos;inscrire à la randonnée
+              <span className="sr-only"> (s&apos;ouvre dans un nouvel onglet)</span>
+            </a>
+          </div>
         </Block>
       </div>
 
