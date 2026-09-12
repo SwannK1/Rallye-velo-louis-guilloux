@@ -33,7 +33,7 @@ function PartenaireBadge({
         style={{ color: "var(--ink-light)" }}
       >
         {partenaire.name}
-        {partenaire.url && (
+        {partenaire.url && !partenaire.additionalUrls && (
           <span className="sr-only"> (s&apos;ouvre dans un nouvel onglet)</span>
         )}
       </span>
@@ -43,7 +43,7 @@ function PartenaireBadge({
   const className =
     "flex items-center gap-3 py-1 rounded transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2";
 
-  if (partenaire.url) {
+  if (partenaire.url && !partenaire.additionalUrls) {
     return (
       <a href={partenaire.url} target="_blank" rel="noopener noreferrer" className={className}>
         {content}
