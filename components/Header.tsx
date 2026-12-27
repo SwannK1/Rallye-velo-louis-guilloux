@@ -45,7 +45,7 @@ export default function Header() {
         <div className="flex items-center justify-between h-14">
           <Link
             href="/"
-            className="text-sm leading-snug font-medium tracking-wide rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="inline-flex min-h-11 flex-col justify-center text-sm leading-snug font-medium tracking-wide rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
             style={{
               fontFamily: "var(--font-playfair), Georgia, serif",
               color: "var(--ink)",
@@ -65,7 +65,7 @@ export default function Header() {
                     <Link
                       href={href}
                       aria-current={active ? "page" : undefined}
-                      className="px-3 py-2 text-sm rounded transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 font-sans"
+                      className="inline-flex min-h-11 items-center px-3 py-2 text-sm rounded transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 font-sans"
                       style={
                         active
                           ? {
@@ -93,7 +93,7 @@ export default function Header() {
             aria-controls="mobile-nav"
             aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"}
             onClick={() => setMenuOpen(!menuOpen)}
-            className="lg:hidden flex items-center justify-center w-11 h-11 rounded transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="lg:hidden shrink-0 flex items-center justify-center w-11 h-11 rounded transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
             style={{ color: "var(--ink-light)" }}
           >
             {menuOpen ? (
