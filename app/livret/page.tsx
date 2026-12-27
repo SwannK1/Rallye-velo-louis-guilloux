@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Button from "@/components/Button";
 import { pageMetadata, SITE_NAME } from "@/lib/seo";
 
-const title = "Livret";
+const title = "Livret de l’édition 2026";
 const description =
   "Le livret du participant de la Randonnée vélo Louis Guilloux, 20 septembre 2026 à Saint-Brieuc.";
 
@@ -28,7 +28,7 @@ export default function LivretPage() {
         className="text-lg leading-relaxed mb-6"
         style={{ color: "var(--ink-light)" }}
       >
-        Le livret accompagne la randonnée étape par étape, avec les extraits
+        Retrouvez les étapes de la randonnée du 20 septembre 2026, les extraits
         littéraires et les informations pratiques de chaque lieu.
       </p>
       <p
@@ -38,7 +38,7 @@ export default function LivretPage() {
         Retrouvez le parcours complet dans sa version numérique (PDF, 18,02 Mo).
       </p>
       <Button href="/livret.pdf" variant="accent" external>
-        Consulter le livret
+        Ouvrir le livret PDF
       </Button>
     </div>
   );

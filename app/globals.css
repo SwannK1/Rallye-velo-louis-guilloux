@@ -5,10 +5,10 @@
   --paper: #F5F0E8;
   --ink: #1C1810;
   --ink-light: #5A4F42;
-  --stone: #73665A;
+  --stone: #6C5F53;
   --muted: #EDE7DB;
   --frame: #DDD5C8;
-  --accent: #A45225;
+  --accent: #923F1D;
   --accent-bg: #F0E8D8;
 
   /* Accent secondaire « après-midi » (baie / horizon) — un seul ton
@@ -89,6 +89,22 @@ button:hover {
 a:active,
 button:active {
   opacity: 0.55;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent-secondary);
+  outline-offset: 3px;
+}
+
+:where(a, button, [id]) {
+  scroll-margin-top: 4.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a, button, .card-link {
+    transition: none !important;
+  }
 }
 
 /* Cartes et lignes cliquables : un contour plus chaud au survol plutôt

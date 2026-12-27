@@ -11,21 +11,21 @@ import Pill from "@/components/Pill";
 import Quote from "@/components/Quote";
 import RouteDivider from "@/components/RouteDivider";
 import { pageMetadata } from "@/lib/seo";
-import { eventJsonLd } from "@/lib/structuredData";
+import { archiveJsonLd } from "@/lib/structuredData";
 
 const heroImage = {
   src: "/images/accueil/louis-guilloux-accueil.jpg",
   alt: "Dessin de Louis Guilloux à vélo devant une maison de la plage de La Grandville.",
 };
 
-const homeTitle = "Randonnée vélo Louis Guilloux — Saint-Brieuc, 20 septembre 2026";
+const homeTitle = "Randonnée vélo Louis Guilloux à Saint-Brieuc | Archives 2026";
 
 export const metadata: Metadata = {
   title: { absolute: homeTitle },
   ...pageMetadata({
     ogTitle: homeTitle,
     description:
-      "Randonnée à vélo littéraire sur les traces de Louis Guilloux à Saint-Brieuc : deux parcours, des étapes patrimoniales et des extraits lus en chemin, le 20 septembre 2026.",
+      "Retrouvez les deux parcours, les lectures et le livret de la randonnée littéraire du 20 septembre 2026, de Saint-Brieuc à Hillion.",
     path: "/",
     image: { url: heroImage.src, alt: heroImage.alt },
   }),
@@ -37,7 +37,7 @@ export default function HomePage() {
 
   return (
     <div>
-      <JsonLd data={eventJsonLd()} />
+      <JsonLd data={archiveJsonLd()} />
       {/* ── Hero ──────────────────────────────────────────────────────── */}
       <section
         className="border-b"
@@ -49,7 +49,7 @@ export default function HomePage() {
               className="text-sm font-sans tracking-widest uppercase mb-4"
               style={{ color: "var(--stone)" }}
             >
-              20 septembre 2026 · Saint-Brieuc
+              Saint-Brieuc · 20 septembre 2026
             </p>
             <h1
               className="text-4xl sm:text-5xl lg:text-6xl leading-tight"
@@ -63,16 +63,16 @@ export default function HomePage() {
               className="mt-6 text-lg leading-relaxed max-w-xl"
               style={{ color: "var(--ink-light)" }}
             >
-              Une balade à vélo sur les traces de l&apos;écrivain briochin Louis
-              Guilloux — de la gare de Saint-Brieuc aux paysages d&apos;Hillion,
-              en passant par les lieux qui ont nourri son œuvre.
+              De la gare de Saint-Brieuc jusqu&apos;à Hillion, retrouvez les
+              lieux et les lectures de cette journée à vélo sur les traces de
+              l&apos;écrivain briochin.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <Button href="/parcours" variant="primary">
                 Voir les parcours
               </Button>
-              <Button href="/programme" variant="outline">
-                Programme de la journée
+              <Button href="/livret" variant="outline">
+                Consulter le livret
               </Button>
             </div>
           </div>
@@ -347,7 +347,7 @@ export default function HomePage() {
                 className="text-xl mb-2"
                 style={{ color: "var(--ink)" }}
               >
-                Programme de la journée
+                Programme du 20 septembre 2026
               </h2>
               <p
                 className="text-sm leading-relaxed mb-4 font-sans"

@@ -9,9 +9,9 @@ import { getImageById } from "@/lib/data/images";
 import { getParcoursById } from "@/lib/data/parcours";
 import { pageMetadata, SITE_NAME } from "@/lib/seo";
 
-const title = "Programme";
+const title = "Programme du 20 septembre 2026";
 const description =
-  "Une journée à vélo dans Saint-Brieuc et jusqu'à Hillion, sur les pas de Louis Guilloux et Georges Palante.";
+  "Retour sur la journée du 20 septembre 2026 à vélo, de Saint-Brieuc à Hillion, sur les pas de Louis Guilloux et Georges Palante.";
 
 export const metadata: Metadata = {
   title,
@@ -101,12 +101,14 @@ export default function ProgrammePage() {
       <section className="py-10 text-center">
         <p className="font-sans text-xs font-semibold tracking-widest" style={{ color: "var(--accent)" }}>18 H · ARRIVÉE</p>
         <h2 className="mt-2 text-2xl">Maison Louis Guilloux — 13 rue Lavoisier</h2>
-        <p className="mt-3" style={{ color: "var(--ink-light)" }}>La randonnée s&apos;achève là où vécurent Louis et Renée Guilloux, à Saint-Brieuc.</p>
+        <p className="mt-3" style={{ color: "var(--ink-light)" }}>Le parcours se terminait là où vécurent Louis et Renée Guilloux, à Saint-Brieuc.</p>
         <Link href="/louis-guilloux" className="mt-4 inline-block font-sans text-sm font-semibold" style={{ color: "var(--accent)" }}>En savoir plus →</Link>
       </section>
 
       <p className="rounded-xl border p-5 text-sm" style={{ borderColor: "var(--frame)", background: "var(--muted)", color: "var(--ink-light)" }}>
-        Participation gratuite, à la journée ou à la demi-journée. Consultez la page <Link href="/infos-pratiques" className="font-semibold underline">Infos pratiques</Link> pour préparer votre venue et vous inscrire.
+        L’édition 2026 est terminée. Retrouvez{" "}
+        <Link href="/livret" className="font-semibold underline underline-offset-4">le livret des lectures</Link>{" "}
+        et les <Link href="/infos-pratiques" className="font-semibold underline underline-offset-4">informations pratiques de la journée</Link>.
       </p>
     </div>
   );

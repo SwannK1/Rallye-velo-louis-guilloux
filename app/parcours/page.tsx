@@ -67,7 +67,7 @@ export default function ParcoursPage() {
         className="font-sans text-sm mb-10"
         style={{ color: "var(--stone)" }}
       >
-        Deux parcours cyclistes le 20 septembre 2026 à Saint-Brieuc.
+        Les deux itinéraires de l’édition du 20 septembre 2026 à Saint-Brieuc.
       </p>
 
       <div className="flex flex-col gap-6">

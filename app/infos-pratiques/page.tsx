@@ -9,9 +9,9 @@ import { pageMetadata, SITE_NAME } from "@/lib/seo";
 
 const pauseImage = getImageById("villa-rohannec-h-contemporaine");
 
-const title = "Infos pratiques";
+const title = "Infos pratiques de l’édition 2026";
 const description =
-  "Rendez-vous, parcours et pauses de la Randonnée vélo Louis Guilloux, le 20 septembre 2026 à Saint-Brieuc.";
+  "Archives du 20 septembre 2026 à Saint-Brieuc. Retrouvez les horaires, les cartes des parcours et le livret de la randonnée vélo Louis Guilloux.";
 
 export const metadata: Metadata = {
   title,
@@ -148,11 +148,13 @@ export default function InfosPratiquesPage() {
         className="text-lg leading-relaxed mb-10"
         style={{ color: "var(--ink-light)" }}
       >
-        L&apos;essentiel à savoir le jour de la randonnée.
+        Cette édition est terminée. Les inscriptions sont closes. Retrouvez les{" "}
+        <Link className="font-semibold underline underline-offset-4" href="/parcours">deux parcours</Link>{" "}
+        et le <Link className="font-semibold underline underline-offset-4" href="/livret">livret de la journée</Link>.
       </p>
 
       <div className="flex flex-col gap-6">
-        <Block icon={<IconPin />} title="Rendez-vous">
+        <Block icon={<IconPin />} title="Horaires de l’édition 2026">
           <ul className="space-y-4">
             <li
               className="flex gap-4 border-l-2 pl-3 -ml-px"
@@ -267,7 +269,7 @@ export default function InfosPratiquesPage() {
         <Block icon={<IconPicnic />} title="Repas / pauses">
           <div className="flex flex-col sm:flex-row gap-4">
             <p className="flex-1" style={{ color: "var(--ink-light)" }}>
-              Un pique-nique est prévu à la mi-journée à la{" "}
+              Un pique-nique était prévu à la mi-journée à la{" "}
               <strong>Villa Rohannec&apos;h</strong>, avec présentation du
               lieu et activités littéraires.
             </p>
@@ -289,31 +291,21 @@ export default function InfosPratiquesPage() {
         <Block icon={<IconInfo />} title="Participation">
           <div className="space-y-3" style={{ color: "var(--ink-light)" }}>
             <p>
-              La participation est <strong>gratuite</strong>, à la journée
+              La participation était <strong>gratuite</strong>, à la journée
               complète ou à la demi-journée, avec un vélo classique ou
               électrique.
             </p>
             <p>
-              Le parcours est accessible aux personnes à mobilité réduite
-              grâce à À Triporteur et aux Vagabonheurs, sur réservation.
+              À Triporteur et Les Vagabonheurs proposaient un accompagnement
+              sur réservation aux personnes à mobilité réduite.
             </p>
-            <a
-              href="https://framaforms.org/inscription-randonnee-velo-louis-guilloux-dimanche-20-septembre-2026-1787397713"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block py-1 -my-1 font-sans text-sm font-semibold underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 rounded"
-              style={{ color: "var(--accent)" }}
-            >
-              S&apos;inscrire à la randonnée
-              <span className="sr-only"> (s&apos;ouvre dans un nouvel onglet)</span>
-            </a>
           </div>
         </Block>
       </div>
 
       <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-4">
         <Button href="/programme" variant="accent">
-          Voir le programme
+          Programme 2026
         </Button>
         <div className="flex flex-col sm:flex-row gap-4">
           <Link

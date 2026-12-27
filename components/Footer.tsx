@@ -97,7 +97,7 @@ export default function Footer() {
               className="text-sm mt-1 font-sans"
               style={{ color: "var(--stone)" }}
             >
-              Saint-Brieuc — 20 septembre 2026
+              Archives du 20 septembre 2026 · Saint-Brieuc
             </p>
           </div>
 

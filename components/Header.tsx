@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 const navLinks = [
   { href: "/", label: "Accueil" },
@@ -25,9 +25,16 @@ function isNavActive(pathname: string, href: string) {
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
+  const menuButton = useRef<HTMLButtonElement>(null);
 
   return (
     <header
+      onKeyDown={(event) => {
+        if (menuOpen && event.key === "Escape") {
+          setMenuOpen(false);
+          menuButton.current?.focus();
+        }
+      }}
       className="sticky top-0 z-50 border-b"
       style={{
         background: "var(--paper)",
@@ -38,13 +45,14 @@ export default function Header() {
         <div className="flex items-center justify-between h-14">
           <Link
             href="/"
-            className="text-sm font-medium tracking-wide rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="text-sm leading-snug font-medium tracking-wide rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
             style={{
               fontFamily: "var(--font-playfair), Georgia, serif",
               color: "var(--ink)",
             }}
           >
             Randonnée vélo Louis Guilloux
+            <span className="block font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-accent-secondary">Archives 2026</span>
           </Link>
 
           {/* Navigation desktop */}
@@ -79,6 +87,7 @@ export default function Header() {
 
           {/* Bouton menu mobile */}
           <button
+            ref={menuButton}
             type="button"
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
@@ -126,7 +135,7 @@ export default function Header() {
       <nav
         id="mobile-nav"
         aria-label="Navigation mobile"
-        className={`lg:hidden border-t ${menuOpen ? "block" : "hidden"}`}
+        className={`lg:hidden max-h-[calc(100dvh-3.5rem)] overflow-y-auto border-t ${menuOpen ? "block" : "hidden"}`}
         style={{
           background: "var(--paper)",
           borderColor: "var(--frame)",

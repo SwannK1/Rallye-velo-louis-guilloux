@@ -12,33 +12,24 @@ export function websiteJsonLd() {
     name: SITE_NAME,
     url: SITE_URL,
     description:
-      "Randonnée vélo littéraire sur les traces de Louis Guilloux à Saint-Brieuc, le 20 septembre 2026.",
+      "Archives de la randonnée vélo Louis Guilloux du 20 septembre 2026 à Saint-Brieuc.",
     inLanguage: "fr-FR",
   };
 }
 
-export function eventJsonLd() {
+export function archiveJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": "Event",
-    name: SITE_NAME,
-    startDate: "2026-09-20T10:00:00+02:00",
-    endDate: "2026-09-20T18:00:00+02:00",
-    eventStatus: "https://schema.org/EventScheduled",
-    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-    description:
-      "Randonnée à vélo littéraire sur les traces de Louis Guilloux à Saint-Brieuc : deux parcours, des étapes patrimoniales et des extraits lus en chemin.",
-    location: {
-      "@type": "Place",
-      name: "Saint-Brieuc",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Saint-Brieuc",
-        addressCountry: "FR",
-      },
-    },
-    image: [`${SITE_URL}/images/lieux/tour-cesson-contemporaine.jpg`],
+    "@type": "CollectionPage",
+    name: `${SITE_NAME} — Archives 2026`,
+    description: "Parcours, programme et livret de la randonnée littéraire du 20 septembre 2026 à Saint-Brieuc.",
+    inLanguage: "fr-FR",
     url: SITE_URL,
+    hasPart: [
+      { "@type": "WebPage", name: "Les parcours", url: `${SITE_URL}/parcours` },
+      { "@type": "WebPage", name: "Le programme", url: `${SITE_URL}/programme` },
+      { "@type": "WebPage", name: "Le livret", url: `${SITE_URL}/livret` },
+    ],
   };
 }
 
